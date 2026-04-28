@@ -4,47 +4,49 @@ Inside that directory, you can run several commands:
 
 
 
-&#x20; npx playwright test
+Runs the end-to-end tests:
 
-&#x20;   Runs the end-to-end tests.
-
-
-
-&#x20; npx playwright test --ui
-
-&#x20;   Starts the interactive UI mode.
+```bash
+npx playwright test
+```
 
 
+Starts the interactive UI mode: 
 
-&#x20; npx playwright test --project=chromium
+```bash
+npx playwright test --ui
+```
 
-&#x20;   Runs the tests only on Desktop Chrome.
+Runs the tests only on Desktop Chrome: 
 
+```bash
+npx playwright test --project=chromium
+```
 
+Runs the tests in a specific file: 
 
-&#x20; npx playwright test example
+```bash
+npx playwright test example
+```
 
-&#x20;   Runs the tests in a specific file.
+Runs the tests in debug mode:
 
+```bash
+npx playwright test --debug
+```
 
+Auto generate tests with Codegen:
 
-&#x20; npx playwright test --debug
-
-&#x20;   Runs the tests in debug mode.
-
-
-
-&#x20; npx playwright codegen
-
-&#x20;   Auto generate tests with Codegen.
-
+```bash
+npx playwright codegen
+```
 
 
 We suggest that you begin by typing:
 
-
-
-&#x20;   npx playwright test
+```bash
+npx playwright test
+```
 
 
 

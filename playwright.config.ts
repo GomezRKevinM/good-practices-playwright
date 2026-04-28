@@ -24,6 +24,8 @@ export default defineConfig({
     screenshot: 'only-on-failure',
     video: 'retain-on-failure',
     actionTimeout: 10000,            // Tiempo límite para cada click/type
+    testIdAttribute: 'data-test',             // Facilita la selección de elementos en los tests
+    headless: true,                 // Ejecutar en modo headless para CI, puedes cambiarlo a false para desarrollo local
   },
 
   projects: [
