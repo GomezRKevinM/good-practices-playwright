@@ -12,6 +12,7 @@
       "@fixtures/*": ["src/fixtures/*"]
     },
     "types": ["node", "@playwright/test"],
-    "skipLibCheck": true
+    "skipLibCheck": true,
+    "allowSyntheticDefaultImports": true
   }
 }

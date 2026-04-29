@@ -1,11 +1,16 @@
 {
   "name": "good-practices",
   "version": "1.0.0",
-  "description": "",
+  "description": " This repository is for learn and implement goods practices for playwright in Typescript",
   "main": "index.js",
-  "scripts": {},
+  "scripts": {
+    "tests": "npx playwright test",
+    "show-report": "npx playwright show-report",
+    "tests-report": "npx playwright test && playwright show-report",
+    "show-trace": "npx playwright show-trace"
+  },
   "keywords": [],
-  "author": "",
+  "author": "Kevin Gómez",
   "license": "ISC",
   "type": "commonjs",
   "devDependencies": {

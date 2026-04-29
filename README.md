@@ -1,8 +1,16 @@
-# About Playwright commands
+# Good Practices for Playwright with TS
+
+## Content
+
+| # | link                      | resume                    |
+|---|---------------------------|---------------------------|
+| 1 | [modulo 1](./modulo-1.md) | fundaments and pro config |
+| 2 | [modulo 2](./modulo-2.md) | POM and Fixtures          |
+
+
+## Commands
 
 Inside that directory, you can run several commands:
-
-
 
 Runs the end-to-end tests:
 
